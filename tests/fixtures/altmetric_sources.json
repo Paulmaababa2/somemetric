@@ -1,0 +1,285 @@
+{
+ "retrieved": "2026-12-23",
+ "source": "https://embed.altmetric.com/assets/embed.js (badge source definitions)",
+ "sources": [
+  {
+   "id": 5,
+   "colour": "#B60000",
+   "name": "News",
+   "code": "m",
+   "pos": 0,
+   "key": "msm",
+   "legend": "Picked up by **COUNT** news outlet(s)",
+   "counts": [
+    "cited_by_msm_count"
+   ]
+  },
+  {
+   "id": 18,
+   "colour": "#33741c",
+   "name": "Book reviews",
+   "code": "k",
+   "pos": 2,
+   "key": "book_reviews",
+   "legend": "Reviewed in **COUNT** outlet(s)",
+   "counts": [
+    "cited_by_book_reviews_count"
+   ]
+  },
+  {
+   "id": 2,
+   "colour": "#e89500",
+   "name": "Blogs",
+   "code": "b",
+   "pos": 3,
+   "key": "feeds",
+   "legend": "Blogged by **COUNT**",
+   "counts": [
+    "cited_by_feeds_count"
+   ]
+  },
+  {
+   "id": 16,
+   "colour": "#5b17e8",
+   "name": "Policy documents",
+   "code": "d",
+   "pos": 4,
+   "key": "policies",
+   "legend": "Referenced in **COUNT** policy source(s)",
+   "counts": [
+    "cited_by_policies_count"
+   ]
+  },
+  {
+   "id": 1,
+   "colour": "#2F90B9",
+   "name": "X",
+   "code": "t",
+   "pos": 5,
+   "key": "tweeters",
+   "legend": "Posted by **COUNT** X user(s)",
+   "counts": [
+    "cited_by_tweeters_count"
+   ]
+  },
+  {
+   "id": 19,
+   "colour": "#7cad8d",
+   "name": "Syllabi",
+   "code": "y",
+   "pos": 6,
+   "key": "syllabi",
+   "legend": "Referenced in **COUNT** syllabi",
+   "counts": [
+    "cited_by_syllabi_count"
+   ]
+  },
+  {
+   "id": 20,
+   "colour": "#d45029",
+   "name": "Patents",
+   "code": "a",
+   "pos": 7,
+   "key": "patents",
+   "legend": "Referenced in **COUNT** patent(s)",
+   "counts": [
+    "cited_by_patents_count"
+   ]
+  },
+  {
+   "id": 14,
+   "colour": "#bdbdbd",
+   "name": "Peer reviews",
+   "code": "e",
+   "pos": 8,
+   "key": "peer_review_sites",
+   "legend": "Mentioned by **COUNT** peer review site(s)",
+   "counts": [
+    "cited_by_peer_review_sites_count"
+   ]
+  },
+  {
+   "id": 15,
+   "colour": "#df931b",
+   "name": "Weibo",
+   "code": "s",
+   "pos": 9,
+   "key": "weibo",
+   "legend": "Mentioned by **COUNT** weibo user(s)",
+   "counts": [
+    "cited_by_weibo_count"
+   ]
+  },
+  {
+   "id": 3,
+   "colour": "#0b2ca4",
+   "name": "Facebook",
+   "code": "f",
+   "pos": 10,
+   "key": "fbwalls",
+   "legend": "On **COUNT** Facebook page(s)",
+   "counts": [
+    "cited_by_fbwalls_count"
+   ]
+  },
+  {
+   "id": 13,
+   "colour": "#3b2a3d",
+   "name": "Wikipedia",
+   "code": "w",
+   "pos": 11,
+   "key": "wikipedia",
+   "legend": "Referenced in **COUNT** Wikipedia page(s)",
+   "counts": [
+    "cited_by_wikipedia_count"
+   ]
+  },
+  {
+   "id": 4,
+   "colour": "#912470",
+   "name": "Google+",
+   "code": "g",
+   "pos": 12,
+   "key": "gplus",
+   "legend": "Mentioned in **COUNT** Google+ post(s)",
+   "counts": [
+    "cited_by_gplus_count"
+   ]
+  },
+  {
+   "id": 6,
+   "colour": "#00BFFF",
+   "name": "LinkedIn",
+   "code": "l",
+   "pos": 13,
+   "key": "linkedin",
+   "legend": "Mentioned in **COUNT** LinkedIn forum(s)",
+   "counts": [
+    "cited_by_linkedin_count"
+   ]
+  },
+  {
+   "id": 7,
+   "colour": "#B9DDEB",
+   "name": "Reddit",
+   "code": "r",
+   "pos": 14,
+   "key": "rdts",
+   "legend": "Reddited by **COUNT**",
+   "counts": [
+    "cited_by_rdts_count"
+   ]
+  },
+  {
+   "id": 9,
+   "colour": "#9c4e00",
+   "name": "Pinterest",
+   "code": "p",
+   "pos": 15,
+   "key": "pinners",
+   "legend": "Pinned by **COUNT** on Pinterest",
+   "counts": [
+    "cited_by_pinners_count"
+   ]
+  },
+  {
+   "id": 8,
+   "colour": "#CB2D2D",
+   "name": "F1000",
+   "code": "1",
+   "pos": 16,
+   "key": "rh",
+   "legend": "Highlighted by **COUNT** platform(s)",
+   "counts": [
+    "cited_by_f1000_count",
+    "cited_by_rh_count"
+   ]
+  },
+  {
+   "id": 10,
+   "colour": "#EFEFEF",
+   "name": "QnA",
+   "code": "q",
+   "pos": 17,
+   "key": "qna",
+   "legend": "Mentioned in **COUNT** Q&A thread(s)",
+   "counts": [
+    "cited_by_forums_count",
+    "cited_by_qna_count",
+    "cited_by_qs_count"
+   ]
+  },
+  {
+   "id": 11,
+   "colour": "#98C973",
+   "name": "Video",
+   "code": "v",
+   "pos": 18,
+   "key": "videos",
+   "legend": "On **COUNT** video(s)",
+   "counts": [
+    "cited_by_videos_count"
+   ]
+  },
+  {
+   "id": 12,
+   "colour": "#EFEFEF",
+   "name": "Unknown",
+   "code": "?",
+   "pos": 19,
+   "key": "",
+   "legend": "Mentioned in **COUNT** misc. post(s)",
+   "counts": [
+    "cited_by_unknown_count"
+   ]
+  },
+  {
+   "id": 21,
+   "colour": "#15BABC",
+   "name": "Clinical guidelines",
+   "code": "c",
+   "pos": 20,
+   "key": "guidelines",
+   "legend": "Referenced in **COUNT** clinical guideline source(s)",
+   "counts": [
+    "cited_by_guidelines_count"
+   ]
+  },
+  {
+   "id": 22,
+   "colour": "#1185FE",
+   "name": "Bluesky",
+   "code": "u",
+   "pos": 21,
+   "key": "bluesky",
+   "legend": "Posted by **COUNT** Bluesky user(s)",
+   "counts": [
+    "cited_by_bluesky_count"
+   ]
+  },
+  {
+   "id": 23,
+   "colour": "#90089C",
+   "name": "Podcasts",
+   "code": "o",
+   "pos": 22,
+   "key": "podcasts",
+   "legend": "Picked up by **COUNT** podcast(s)",
+   "counts": [
+    "cited_by_podcasts_count"
+   ]
+  },
+  {
+   "id": 24,
+   "colour": "#f24c5b",
+   "name": "Seminars",
+   "code": "n",
+   "pos": 23,
+   "key": "seminars",
+   "legend": "Presented in **COUNT** seminar series",
+   "counts": [
+    "cited_by_seminars_count"
+   ]
+  }
+ ]
+}

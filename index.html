@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SoMeMetric · Research impact analytics</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' width='34' height='34'%3E%3Cg fill='none' stroke-width='4.2' stroke-linecap='round'%3E%3Cpath d='M20 3.5 34.3 11.75' stroke='%232f80c3'/%3E%3Cpath d='M34.3 11.75v16.5' stroke='%2327b0e6'/%3E%3Cpath d='M34.3 28.25 20 36.5' stroke='%237ab51d'/%3E%3Cpath d='M20 36.5 5.7 28.25' stroke='%23f2a900'/%3E%3Cpath d='M5.7 28.25v-16.5' stroke='%23e8662b'/%3E%3Cpath d='M5.7 11.75 20 3.5' stroke='%23c2185b'/%3E%3C/g%3E%3Cpath d='M10.5 21h4.2l2.6-6.4 4.3 11.4 2.7-6.4h5.2' fill='none' stroke='%231e1a4d' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta name="description" content="Retrieve Dimensions citations, Field Citation Ratios and Relative Citation Ratios, and the official Altmetric Attention Score with all 23 Altmetric sources and journal context, for one DOI or thousands, and download the results in every common format.">
+<meta name="author" content="Snehasish Paul and Ashish Kumar">
+<meta property="og:title" content="SoMeMetric · Open research impact workbench">
+<meta property="og:description" content="Subscription-free research-impact analysis built on two providers: Dimensions (citations, FCR, RCR) and Altmetric (Attention Score, 23 sources, journal context).">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://paulmaababa2.github.io/somemetric/">
+<link rel="canonical" href="https://paulmaababa2.github.io/somemetric/">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script src="assets/vendor/chart.umd.4.4.1.min.js" defer></script>
+<script src="assets/vendor/xlsx.full.0.18.5.min.js" defer></script>
+<script src="assets/vendor/jszip.3.10.1.min.js" defer></script>
+<link rel="preconnect" href="https://badge.dimensions.ai" crossorigin>
+<link rel="preconnect" href="https://metrics-api.dimensions.ai" crossorigin>
+<link rel="preconnect" href="https://api.altmetric.com" crossorigin>
+<link rel="preconnect" href="https://embed.altmetric.com" crossorigin>
+<link rel="stylesheet" href="assets/style.css?v=82">
+<link rel="stylesheet" href="assets/tw.css?v=82">
+</head>
+<body>
+<noscript><p style="margin:0;padding:12px 16px;background:#0b3d91;color:#fff;font:15px/1.5 Roboto,Arial,sans-serif">SoMeMetric runs in the browser and needs JavaScript. Please enable JavaScript and reload the page.</p></noscript>
+<a href="#main" class="skip">Skip to content</a>
+<div class="shell">
+  <aside class="side" aria-label="Sections">
+    <a href="#" class="brand" data-go="home" aria-label="SoMeMetric home"><span class="logo" aria-hidden="true"><svg class="logo-mark" viewBox="0 0 40 40" width="34" height="34" aria-hidden="true" focusable="false"><g fill="none" stroke-width="4.2" stroke-linecap="round"><path d="M20 3.5 34.3 11.75" stroke="#2f80c3"/><path d="M34.3 11.75v16.5" stroke="#27b0e6"/><path d="M34.3 28.25 20 36.5" stroke="#7ab51d"/><path d="M20 36.5 5.7 28.25" stroke="#f2a900"/><path d="M5.7 28.25v-16.5" stroke="#e8662b"/><path d="M5.7 11.75 20 3.5" stroke="#c2185b"/></g><path d="M10.5 21h4.2l2.6-6.4 4.3 11.4 2.7-6.4h5.2" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><b>SoMeMetric</b><small>Research impact analytics</small></span></a>
+    <nav class="nav" id="nav">
+      <button data-go="home" class="active"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 10 4l7 5.5V16a1 1 0 0 1-1 1h-3.5v-4.5h-5V17H4a1 1 0 0 1-1-1z"/></svg><span>Start</span></button>
+      <p class="nav-h">Analyse</p>
+      <button data-go="dsearch"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="8.5" cy="8.5" r="5"/><path d="m12.5 12.5 4.5 4.5M6.5 8.5h4M8.5 6.5v4"/></svg><span>Dimensions search</span></button>
+      <button data-go="profile"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2.5" width="12" height="15" rx="1.5"/><path d="M7 7h6M7 10h6M7 13h4"/></svg><span>Output</span></button>
+      <button data-go="batch"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="3" width="15" height="14" rx="1.5"/><path d="M2.5 7.5h15M2.5 12h15M8 3v14"/></svg><span>Bulk DOIs</span></button>
+      <button data-go="author"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="7" r="3.2"/><path d="M3.5 17c.8-3.3 3.4-5 6.5-5s5.7 1.7 6.5 5"/></svg><span>Author metrics</span></button>
+      <button data-go="journal"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3h9.5A2.5 2.5 0 0 1 16 5.5V17H6.5A2.5 2.5 0 0 1 4 14.5z"/><path d="M4 14.5A2.5 2.5 0 0 1 6.5 12H16"/></svg><span>Journal metrics</span></button>
+      <button data-go="ids"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="15" height="12" rx="2"/><circle cx="7.5" cy="9.5" r="2"/><path d="M4.8 13.6a3 3 0 0 1 5.4 0M12 8.5h3.5M12 11.5h3.5"/></svg><span>Scopus Author &amp; Organization</span></button>
+      <button data-go="compare"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16V9M8 16V4M13 16v-5M18 16V7"/></svg><span>Compare</span></button>
+      <button data-go="lab"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 2.5h5M8.5 2.5v5L4 15.5A1.3 1.3 0 0 0 5.2 17.5h9.6a1.3 1.3 0 0 0 1.2-2L11.5 7.5v-5"/><path d="M6 12.5h8"/></svg><span>Analysis lab</span></button>
+      <p class="nav-h">Monitor</p>
+      <button data-go="watch"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="M10 6v4l2.5 2"/></svg><span>Watchlist</span></button>
+      <p class="nav-h">Data</p>
+      <button data-go="discover"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="8.5" cy="8.5" r="5"/><path d="m12.5 12.5 4.5 4.5"/></svg><span>Dataset builder</span></button>
+      <button data-go="console"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 7-3 3 3 3M14 7l3 3-3 3M11.5 4.5l-3 11"/></svg><span>API console</span></button>
+      <button data-go="method"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="2.5"/><path d="M10 2.5v2M10 15.5v2M2.5 10h2M15.5 10h2M4.7 4.7l1.4 1.4M13.9 13.9l1.4 1.4M4.7 15.3l1.4-1.4M13.9 6.1l1.4-1.4"/></svg><span>Methods &amp; settings</span></button>
+      <button data-go="about"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="M10 9v5M10 6.2v.1"/></svg><span>About &amp; citation</span></button>
+    </nav>
+    <div class="side-foot"><p id="clock"></p><p>Live data: Dimensions and Altmetric</p></div>
+  </aside>
+
+  <main id="main" class="main">
+  <div class="topbar">
+    <form id="omni" role="search" class="omni"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="8.5" cy="8.5" r="5"/><path d="m12.5 12.5 4.5 4.5"/></svg><label for="omniQ" class="sr-only">Search</label><input id="omniQ" placeholder="DOI, PMID, list of DOIs, ORCID iD, ISSN or keywords" autocomplete="off" spellcheck="false"><kbd>Enter</kbd></form>
+    <span class="top-meta">Dimensions · Altmetric</span>
+    <div class="top-act"><button type="button" id="spRefresh" class="tbtn" title="Fetch the current page again from the providers, bypassing the browser cache"><svg viewBox="0 0 20 20" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M16 10a6 6 0 1 1-1.8-4.3"/><path d="M16 3.5v3.2h-3.2"/></svg><span>Refresh</span></button><button type="button" id="spClear" class="tbtn" title="Remove results, entered queries, watchlist or settings"><svg viewBox="0 0 20 20" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h12M8 6V4h4v2M6 6l.8 10h6.4L14 6"/></svg><span>Clear data</span></button></div>
+  </div>
+
+  <!-- HOME -->
+  <section id="p-home" class="page" aria-labelledby="h-home">
+    <div class="home-intro">
+      <p class="crumb">SoMeMetric 4.9</p>
+      <h1 id="h-home" class="home-h">Research Impact Analytics with Dimensions and Altmetric</h1>
+      <p class="home-lede">Retrieve citations, field-normalised impact, readership and online attention for a publication, a list of DOIs, an author or a journal. Analyse the results, check them against Dimensions and export everything, without leaving this page or paying for a subscription.</p>
+      <div class="hero-act"><button class="btn hero-btn" data-go="batch">Analyse a list of DOIs</button><button class="btn-o hero-btn2" data-go="profile">Look up one publication</button></div>
+      <ul class="hero-facts"><li><b>2</b><span>indicator providers</span></li><li><b>5,000</b><span>DOIs per run</span></li><li><b>0</b><span>subscriptions or log-ins</span></li></ul>
+    </div>
+    <div class="home-grid">
+      <div>
+        <h2 class="home-sec">What would you like to analyse?</h2>
+        <p class="home-sub">Choose what you have in hand. Each route opens a form with an example filled in, so it can be tried before your own data are used.</p>
+        <div class="tasks">
+          <button class="task c1" data-go="profile"><span class="task-ic"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M14 3v4h4M9 12h6M9 16h4"/></svg></span><span class="task-body"><span class="task-k">One publication</span><span class="task-d">Every indicator for a single DOI, each shown with its provider and the time it was retrieved.</span><span class="task-g"><span class="sr-only">Gives: </span>Citations, FCR and RCR, Altmetric score, journal context</span></span><span class="task-f"><span class="task-e"><span class="sr-only">Example: </span>10.1108/jd-12-2021-0241</span><span class="task-go" aria-hidden="true">Open<svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span></button>
+          <button class="task c2" data-go="batch"><span class="task-ic"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14h18M9 4v16"/></svg></span><span class="task-body"><span class="task-k">A list of DOIs</span><span class="task-d">Up to 5,000 DOIs, pasted or uploaded as text, CSV, RIS, BibTeX or Scopus files.</span><span class="task-g"><span class="sr-only">Gives: </span>Figures, statistics, every export format</span></span><span class="task-f"><span class="task-e"><span class="sr-only">Example: </span>Paste or upload a file</span><span class="task-go" aria-hidden="true">Open<svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span></button>
+          <button class="task c3" data-go="author"><span class="task-ic"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c1-3.8 4-5.8 7.5-5.8s6.5 2 7.5 5.8"/></svg></span><span class="task-body"><span class="task-k">An author</span><span class="task-d">Works from an ORCID record, with the author's citation and attention profile.</span><span class="task-g"><span class="sr-only">Gives: </span>h-, g- and i10-index, co-authors, venues</span></span><span class="task-f"><span class="task-e"><span class="sr-only">Example: </span>0000-0001-6065-205X</span><span class="task-go" aria-hidden="true">Open<svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span></button>
+          <button class="task c4" data-go="journal"><span class="task-ic"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11M9 8h6"/></svg></span><span class="task-body"><span class="task-k">A journal</span><span class="task-d">One journal by ISSN or title, or up to 60 journals, such as the LIS core list, compared side by side.</span><span class="task-g"><span class="sr-only">Gives: </span>Citations by year, Altmetric journal attention, DOAJ</span></span><span class="task-f"><span class="task-e"><span class="sr-only">Example: </span>0974-0643 (DJLIT)</span><span class="task-go" aria-hidden="true">Open<svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span></button>
+        </div>
+        <div class="quick" role="group" aria-labelledby="h-quick">
+          <h3 class="quick-h" id="h-quick">Other starting points</h3>
+          <ul class="quick-l">
+            <li><button class="qk" data-go="dsearch"><b>Dimensions search</b><small>DOI, PMID, keywords or ORCID iD, answered by Dimensions only</small><span class="qk-a" aria-hidden="true">&rarr;</span></button></li>
+            <li><button class="qk" data-go="lab"><b>Analysis lab</b><small>Statistical tests on a table of your own</small><span class="qk-a" aria-hidden="true">&rarr;</span></button></li>
+            <li><button class="qk" data-go="discover"><b>Dataset builder</b><small>A DOI set from the works on an ORCID record</small><span class="qk-a" aria-hidden="true">&rarr;</span></button></li>
+            <li><button class="qk" data-go="compare"><b>Compare outputs</b><small>Up to six publications side by side</small><span class="qk-a" aria-hidden="true">&rarr;</span></button></li>
+            <li><button class="qk" data-go="ids"><b>Scopus Author &amp; Organization</b><small>Scopus Author ID, Scopus Organization ID or a Scopus export</small><span class="qk-a" aria-hidden="true">&rarr;</span></button></li>
+            <li><button class="qk" id="homeResume"><b>Resume a session</b><small>Open a session file saved earlier, without fetching again</small><span class="qk-a" aria-hidden="true">&rarr;</span></button></li>
+          </ul>
+        </div>
+        <h2 class="home-sec">How a session usually runs</h2>
+        <ol class="steps">
+          <li><span class="st-n">Step 1</span><b class="st-k">Retrieve</b><p>Enter DOIs, an ORCID iD or a journal. Each value is fetched live from Dimensions or Altmetric, and the progress panel shows which provider answered and which did not.</p><span class="st-w">Bulk DOIs, Author or Journal metrics</span></li>
+          <li><span class="st-n">Step 2</span><b class="st-k">Review</b><p>The results open in tabs for the summary, figures, altmetrics and statistics. Formal tests, such as Spearman or Mann&ndash;Whitney, are in the Analysis lab.</p><span class="st-w">Summary, Figures and Lab tabs</span></li>
+          <li><span class="st-n">Step 3</span><b class="st-k">Verify</b><p>Before a figure is quoted, Dimensions is asked again and every row is linked to its Dimensions record, so any value can be checked at the source.</p><span class="st-w">Verify with Dimensions tab</span></li>
+          <li><span class="st-n">Step 4</span><b class="st-k">Export</b><p>Download the Excel workbook, a single format or everything in one ZIP, with figures at 600 dpi and a session file for reopening the work later.</p><span class="st-w">Export tab</span></li>
+        </ol>
+      </div>
+      <aside class="home-aside" aria-label="Before you start">
+        <h2 class="home-sec">Before you start</h2>
+        <ul class="notes">
+          <li>All indicators come from Dimensions and Altmetric. An Altmetric key is optional: without it the official score and all 23 source counts are read from Altmetric's free badge.</li>
+          <li>Everything runs in your browser. Nothing is stored on a server; settings stay on this device.</li>
+          <li>Report each value with its source and retrieval date, and read the <a href="#disclaimer" data-go="about">responsible-use notes</a>.</li>
+        </ul>
+        <h2 class="home-sec">Sources</h2>
+        <dl class="srcs">
+          <div><dt>Dimensions</dt><dd>Times cited, recent citations, FCR, RCR</dd></div>
+          <div><dt>Altmetric</dt><dd>Attention Score, 23 sources, Mendeley readers, journal context</dd></div>
+          <div><dt>Dimensions record, DataCite, ORCID</dt><dd>Bibliographic metadata and identifier lists only, no indicators</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <!-- DIMENSIONS SEARCH -->
+  <section id="p-dsearch" class="page hidden" aria-labelledby="h-dsearch">
+    <header class="ph"><div><p class="crumb">Analyse</p><h1 id="h-dsearch">Dimensions search</h1></div><p class="ph-note">Search by DOI, PubMed ID, keywords or ORCID iD. Every value on this page comes from Dimensions and from no other database.</p></header>
+    <form id="dsForm" class="panel" novalidate>
+      <div class="ds-top"><div class="seg" role="tablist" aria-label="Search by"><button type="button" role="tab" class="active" aria-selected="true" data-dsmode="doi">DOI</button><button type="button" role="tab" aria-selected="false" data-dsmode="pmid">PubMed ID (PMID)</button><button type="button" role="tab" aria-selected="false" data-dsmode="keyword">Keywords</button><button type="button" role="tab" aria-selected="false" data-dsmode="orcid">ORCID iD</button></div><p id="dsAccess" class="ds-access"></p></div>
+      <p id="dsHint" class="hint mt-3"></p>
+      <div id="dsListWrap" class="mt-3">
+        <label for="dsList" class="lbl" id="dsListLbl">DOIs</label>
+        <textarea id="dsList" class="field mono h-44" spellcheck="false"></textarea>
+        <div class="flex flex-wrap items-center gap-3 mt-3"><label class="btn-o cursor-pointer">Upload list<input type="file" id="dsFile" accept=".txt,.csv,.tsv,.ris,.bib,.nbib" class="sr-only"></label><span id="dsCount" class="muted text-sm" aria-live="polite"></span></div>
+      </div>
+      <div id="dsQWrap" class="mt-3 hidden"><label for="dsQ" class="lbl" id="dsQLbl">Keywords</label><input id="dsQ" class="field" autocomplete="off" spellcheck="false"></div>
+      <div id="dsYearOpts" class="mt-3 hidden">
+        <p id="dsListNote" class="ds-sub hidden">Optional filters for the list. With your Dimensions API key and relay they are applied in Dimensions: identifiers outside them stay in the table, marked, and are left out of the indicators. The free Metrics API returns citation indicators only, so without a key every listed identifier is analysed and the filters are reported as not applied.</p>
+        <div class="grid md:grid-cols-12 gap-4">
+          <label class="md:col-span-2"><span class="lbl">From year</span><input id="dsFrom" type="number" class="field" placeholder="any"></label>
+          <label class="md:col-span-2"><span class="lbl">To year</span><input id="dsTo" type="number" class="field" placeholder="any"></label>
+          <label class="md:col-span-2"><span class="lbl">Publication type</span><select id="dsType" class="field"><option value="">Any type</option><option value="article" selected>Article</option><option value="chapter">Chapter</option><option value="proceeding">Proceeding</option><option value="preprint">Preprint</option><option value="monograph">Monograph</option><option value="book">Book</option></select></label>
+          <label class="md:col-span-2"><span class="lbl">Open access</span><select id="dsOa" class="field"><option value="">Open and closed</option><option value="oa_all">Open access (all)</option><option value="gold">Gold</option><option value="hybrid">Hybrid</option><option value="bronze">Bronze</option><option value="green">Green</option><option value="closed">Closed access</option></select></label>
+          <label class="md:col-span-2"><span class="lbl">Sort by</span><select id="dsSort" class="field"><option value="times_cited">Times cited</option><option value="year">Publication year</option><option value="altmetric">Altmetric score</option><option value="relevance">Relevance</option></select></label>
+          <label class="md:col-span-2"><span class="lbl">Records</span><select id="dsCap" class="field"><option>100</option><option>250</option><option>500</option><option selected>1000</option><option>2000</option><option>5000</option></select></label>
+          <label id="dsKwOpts" class="md:col-span-3"><span class="lbl">Search in</span><select id="dsIndex" class="field"><option value="title_abstract_only">Title and abstract</option><option value="title_only">Title only</option><option value="full_data">Full text and all fields</option><option value="concepts">Concepts</option></select></label>
+          <div class="md:col-span-5"><label for="dsForIn" class="lbl">Field of Research (ANZSRC 2020)</label><div class="flex gap-2"><input id="dsForIn" class="field" list="dsForList" placeholder="Type a code or name, e.g. 4610 Library" autocomplete="off"><button type="button" id="dsForAdd" class="btn-o">Add</button></div><datalist id="dsForList"></datalist><div id="dsForChips" class="ds-chips" aria-live="polite"></div></div>
+          <label class="md:col-span-2"><span class="lbl">Publisher</span><input id="dsPub" class="field" placeholder="e.g. Emerald" autocomplete="off"></label>
+          <label class="md:col-span-2"><span class="lbl">Journal list</span><input id="dsJl" class="field" list="dsJlList" placeholder="e.g. ERA 2015" autocomplete="off"><datalist id="dsJlList"><option value="ERA 2015"><option value="Norwegian register level 1"></datalist></label>
+          <div class="md:col-span-12"><label for="dsSrc" class="lbl">Source titles, ISSNs or source lists (one per line)</label><textarea id="dsSrc" class="field mono" rows="3" spellcheck="false" placeholder="0022-0418&#10;Journal of Documentation&#10;list: Nature"></textarea>
+            <div class="flex flex-wrap gap-2 mt-2"><button type="button" class="btn-o sm" data-dssrc="list: Nature">Nature journals</button><button type="button" class="btn-o sm" data-dssrc="list: PLOS">PLOS journals</button><button type="button" class="btn-o sm" id="dsSrcLis">LIS core list</button><button type="button" class="btn-o sm" id="dsSrcClr">Clear sources</button></div></div>
+          <details id="dsMore" class="ds-more"><summary><span class="ds-more-h">More Dimensions filters</span> <span class="muted text-xs">Researcher, Sustainable Development Goals, other research categories, document type, research organisation, country, funder, MeSH, citation and Altmetric thresholds</span> <span id="dsMoreN" class="ds-moren" aria-live="polite"></span></summary>
+            <div class="grid md:grid-cols-12 gap-4 mt-3">
+              <div class="md:col-span-4"><label for="dsRes" class="lbl">Researcher (one per line)</label><textarea id="dsRes" class="field mono" rows="3" spellcheck="false" placeholder="Mike Thelwall&#10;Thelwall, Mike&#10;0000-0002-1825-0097"></textarea><p class="ds-sub">A name, an ORCID iD or a Dimensions researcher ID (ur.&hellip;). Names and ORCID iDs are matched to Dimensions researcher profiles when the search runs, and every match is listed with the results.</p></div>
+              <fieldset class="md:col-span-7 ds-sdgf"><legend class="lbl">Research categories: Sustainable Development Goals</legend><div id="dsSdgs" class="ds-sdg"></div></fieldset>
+              <div class="md:col-span-6"><label for="dsCatIn" class="lbl">Other research categories</label><div class="flex gap-2"><select id="dsCatScheme" class="field" aria-label="Classification scheme"></select><input id="dsCatIn" class="field" placeholder="Code or name, e.g. 4 Cancer" autocomplete="off"><button type="button" id="dsCatAdd" class="btn-o" aria-label="Add category filter">Add</button></div><div id="dsCatChips" class="ds-chips" aria-live="polite"></div></div>
+              <label class="md:col-span-3"><span class="lbl">Document type</span><select id="dsDoc" class="field"></select></label>
+              <label class="md:col-span-3 ds-chk"><input type="checkbox" id="dsNoRetr"> <span>Leave out retracted publications</span></label>
+              <label class="md:col-span-3"><span class="lbl">Research organisation</span><textarea id="dsOrg" class="field" rows="2" spellcheck="false" placeholder="University of Delhi&#10;grid.&hellip;"></textarea></label>
+              <label class="md:col-span-3"><span class="lbl">Country/territory</span><textarea id="dsCty" class="field" rows="2" spellcheck="false" placeholder="India&#10;GB"></textarea></label>
+              <label class="md:col-span-3"><span class="lbl">Funder</span><textarea id="dsFun" class="field" rows="2" spellcheck="false" placeholder="University Grants Commission"></textarea></label>
+              <label class="md:col-span-3"><span class="lbl">Funder country</span><textarea id="dsFcty" class="field" rows="2" spellcheck="false" placeholder="India"></textarea></label>
+              <label class="md:col-span-4"><span class="lbl">MeSH terms</span><textarea id="dsMesh" class="field" rows="2" spellcheck="false" placeholder="Libraries"></textarea></label>
+              <label class="md:col-span-2"><span class="lbl">Times cited, at least</span><input id="dsMinCit" type="number" min="0" class="field" placeholder="any"></label>
+              <label class="md:col-span-2"><span class="lbl">Altmetric score, at least</span><input id="dsMinAlt" type="number" min="0" step="any" class="field" placeholder="any"></label>
+              <div class="md:col-span-4 ds-morebtns"><button type="button" class="btn-o sm" id="dsMoreClr" aria-label="Clear these filters">Clear these filters</button></div>
+            </div>
+            <p class="ds-sub">One entry per line; entries in one box combine with OR, and the boxes combine with AND. Countries may be given by name or by two-letter code, and organisations or funders by name or GRID ID. These filters use the Dimensions Analytics API fields of the same names. On an imported Dimensions CSV export they are applied again wherever the export carries the matching column.</p>
+          </details>
+        </div>
+        <p class="hint mt-2">Filters combine with AND; several fields of research, several sources, several SDGs or several entries in one box combine with OR. Keywords may be left empty when a filter is set. A named list such as Nature or PLOS is resolved in Dimensions to the journals whose titles begin with that name, and the resolved titles are listed with the results.</p>
+        <p class="muted text-xs mt-1">Query sent to Dimensions: <code id="dsWhere" class="ds-where"></code></p>
+      </div>
+      <div id="dsFallback" class="ds-fb hidden" aria-live="polite">
+        <p id="dsFbText"></p>
+        <ol>
+          <li><a id="dsFbLink" class="lnk" href="https://app.dimensions.ai/discover/publication" target="_blank" rel="noopener">Run this search in the Dimensions web app</a>, export the results as CSV, then <label class="lnk cursor-pointer">import the Dimensions export here<input type="file" id="dsImport" accept=".csv" class="sr-only"></label>. Times cited, FCR, RCR and the other values are read from the export as Dimensions reported them.</li>
+          <li id="dsFbOrcid">Or <button type="button" class="lnk" id="dsFbOrcidBtn">take the DOIs listed on the ORCID record</button> and look each one up in the Dimensions Metrics API. Only the identifiers come from ORCID; every metric comes from Dimensions.</li>
+        </ol>
+        <p class="muted text-xs">To search directly, request a Dimensions API key, deploy the relay in <code>proxy/dimensions-worker.js</code> and enter both under <button type="button" class="lnk" data-go="method">Methods &amp; settings</button>. An ORCID works list is available in the <button type="button" class="lnk" data-go="discover">Dataset builder</button>.</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-3 mt-4 pt-4 border-t"><button id="dsRun" class="btn" type="submit">Search Dimensions</button><button id="dsStop" type="button" class="btn-o hidden">Stop</button></div>
+      <div id="dsProg" class="mt-3" aria-live="polite"></div>
+    </form>
+    <div id="dsOut"></div>
+  </section>
+
+  <!-- PROFILE -->
+  <section id="p-profile" class="page hidden" aria-labelledby="h-profile">
+    <header class="ph"><div><p class="crumb">Analyse</p><h1 id="h-profile">Output profile</h1></div><p class="ph-note">All indicators for a single DOI, with the provider and retrieval time of each value.</p></header>
+    <form id="singleForm" class="searchbar" role="search">
+      <label for="doiInput" class="sr-only">DOI</label>
+      <input id="doiInput" placeholder="Paste a DOI or doi.org link" autocomplete="off" spellcheck="false">
+      <button class="btn" type="submit">Retrieve</button>
+    </form>
+    <p class="hint">Examples:
+      <button class="lnk sample" data-doi="10.1108/jd-12-2021-0241">Journal of Documentation article</button>,
+      <button class="lnk sample" data-doi="10.1038/s41586-020-2649-2">Nature (NumPy)</button>,
+      <button class="lnk sample" data-doi="10.1056/nejmoa2034577">NEJM vaccine trial</button>,
+      <button class="lnk sample" data-doi="10.5281/zenodo.3509134">Zenodo software record</button></p>
+    <div id="singleProgress"></div>
+    <div id="singleOut"></div>
+  </section>
+
+  <!-- BATCH -->
+  <section id="p-batch" class="page hidden" aria-labelledby="h-batch">
+    <header class="ph"><div><p class="crumb">Analyse</p><h1 id="h-batch">Bulk DOI analysis</h1></div><p class="ph-note">Paste or upload up to 5,000 DOIs (text, CSV, Excel, RIS, BibTeX, Scopus or Altmetric Explorer exports).</p></header>
+    <div class="panel">
+      <div class="grid lg:grid-cols-3 gap-6">
+        <div class="lg:col-span-2">
+          <label for="batchInput" class="lbl">DOIs</label>
+          <textarea id="batchInput" class="field mono h-44" spellcheck="false" placeholder="10.1108/jd-12-2021-0241&#10;https://doi.org/10.1038/s41586-020-2649-2&#10;…"></textarea>
+          <div class="flex flex-wrap items-center gap-3 mt-3">
+            <label class="btn-o cursor-pointer">Upload file<input type="file" id="batchFile" accept=".txt,.csv,.tsv,.xlsx,.xls,.ris,.bib,.json" class="sr-only"></label>
+            <label class="btn-o cursor-pointer">Load saved session<input type="file" id="sessionFile" accept=".json" class="sr-only"></label>
+            <span id="batchCount" class="muted text-sm"></span>
+          </div>
+          <p id="batchImpNote" class="hint mt-2 hidden" aria-live="polite"></p>
+        </div>
+        <div>
+          <p class="lbl">Sources to query</p>
+          <div id="srcPick" class="srcpick"></div>
+          <p class="muted text-xs mt-2">Indicators come from Dimensions and Altmetric only; the Dimensions record supplies titles, authors and journals. The Excel files carry the unrounded Altmetric Attention Score. Altmetric journal context needs the relay (Methods &amp; settings).</p>
+        </div>
+      </div>
+      <div class="flex flex-wrap items-center gap-3 mt-5 pt-5 border-t">
+        <button id="batchRun" class="btn">Analyse</button>
+        <button id="batchStop" class="btn-o hidden">Stop</button>
+        <button id="batchRetry" class="btn-o hidden">Retry failed requests</button>
+        <span id="batchEta" class="muted text-sm"></span>
+      </div>
+      <div id="batchProg" class="mt-4"></div>
+    </div>
+    <div id="batchOut"></div>
+  </section>
+
+
+  <!-- AUTHOR -->
+  <section id="p-author" class="page hidden" aria-labelledby="h-author">
+    <header class="ph"><div><p class="crumb">Analyse</p><h1 id="h-author">Author metrics</h1></div><p class="ph-note">h-, g-, i10-index and m-quotient, field-normalised impact, author position, co-authors, venues and attention for every DOI on an ORCID record.</p></header>
+    <form id="auForm" class="panel">
+      <div class="seg" role="tablist" aria-label="Retrieval mode"><button type="button" role="tab" class="active" aria-selected="true" data-aumode="orcid">ORCID iD</button></div>
+      <div class="grid md:grid-cols-12 gap-4 mt-4">
+        <label class="md:col-span-6"><span class="lbl">Author</span><input id="auQ" class="field mono" placeholder="ORCID iD, e.g. 0000-0001-6065-205X" autocomplete="off"></label>
+        <label class="md:col-span-2"><span class="lbl">From year</span><input id="auFrom" type="number" class="field" placeholder="any"></label><label class="md:col-span-2"><span class="lbl">To year</span><input id="auTo" type="number" class="field" placeholder="any"></label>
+        <label class="md:col-span-2"><span class="lbl">Maximum DOIs</span><select id="auCap" class="field"><option>200</option><option>500</option><option selected>1000</option><option>2000</option><option>5000</option></select></label>
+      </div>
+      <div class="flex flex-wrap items-center gap-3 mt-4 pt-4 border-t"><button id="auRun" class="btn" type="submit">Analyse</button><button id="auStop" type="button" class="btn-o hidden">Stop</button><button id="auRetry" type="button" class="btn-o hidden">Retry failed requests</button><span id="auEta" class="muted text-sm"></span></div><div id="auProg" class="mt-4"></div>
+    </form>
+    <div id="auOut"></div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section id="p-ids" class="page hidden" aria-labelledby="h-ids">
+    <header class="ph"><div><p class="crumb">Analyse</p><h1 id="h-ids">Scopus Author and Organization ID</h1></div><p class="ph-note">Collect a publication list from a Scopus Author ID, a Scopus Organization ID or a Scopus export, then analyse every DOI with Dimensions and Altmetric.</p></header>
+    <form id="idForm" class="panel" novalidate>
+      <div class="seg" role="tablist" aria-label="Identifier or source"><button type="button" role="tab" class="active" aria-selected="true" data-idmode="sau">Scopus Author ID</button><button type="button" role="tab" aria-selected="false" data-idmode="saf">Scopus Organization ID</button></div>
+      <p id="idHint" class="hint mt-3"></p>
+      <div class="grid md:grid-cols-12 gap-4">
+        <label class="md:col-span-5"><span class="lbl" id="idQLbl">Scopus Author ID</span><input id="idQ" class="field mono" autocomplete="off" spellcheck="false"></label>
+        <label id="idOrgWrap" class="md:col-span-3 hidden"><span class="lbl">Organisation name (optional)</span><input id="idOrgName" class="field" autocomplete="off" spellcheck="false" placeholder="as shown on Scopus, or a ROR ID"></label>
+        <span id="idYears" class="md:col-span-2 grid grid-cols-2 gap-2"><label><span class="lbl">From year</span><input id="idFrom" type="number" class="field" placeholder="any"></label><label><span class="lbl">To year</span><input id="idTo" type="number" class="field" placeholder="any"></label></span>
+        <label id="idCapWrap" class="md:col-span-2"><span class="lbl">Maximum records</span><select id="idCap" class="field"><option>25</option><option>50</option><option selected>200</option><option>500</option><option>1000</option></select></label>
+      </div>
+      <div id="idFileWrap" class="mt-4"><h4 class="lbl" id="idImpLbl">Or import an export from Scopus</h4>
+        <div id="idDrop" class="id-drop mt-1"><div class="flex flex-wrap items-center gap-3"><label class="btn-o cursor-pointer">Choose files<input type="file" id="idFile" accept=".bib,.ris,.enw,.csv,.tsv,.txt" class="sr-only" multiple></label><span class="muted text-sm">or drop Scopus CSV, RIS or BibTeX files here</span><span id="idFileName" class="text-sm" aria-live="polite"></span><button type="button" id="idClearIn" class="btn-o sm hidden">Clear</button></div>
+        <label class="block mt-3"><span class="lbl">Or paste exported records or DOIs (one per line)</span><textarea id="idPaste" class="field mono h-24" spellcheck="false" placeholder="@article{...}, TY  - JOUR ..., 10.1108/jd-05-2022-0116 ..."></textarea></label>
+</div></div>
+      <div class="flex flex-wrap items-center gap-3 mt-4 pt-4 border-t"><button id="idRun" class="btn" type="submit">Retrieve</button><button id="idStop" type="button" class="btn-o hidden">Stop</button></div>
+      <div id="idProg" class="mt-3" aria-live="polite"></div>
+    </form>
+    <div id="idOut"></div>
+  </section>
+
+  <section id="p-journal" class="page hidden" aria-labelledby="h-journal">
+    <header class="ph"><div><p class="crumb">Analyse</p><h1 id="h-journal">Journal metrics</h1></div><p class="ph-note">Citations per article, Field Citation Ratio, h-index of a publication window, open access, attention and DOAJ status, with the journal record and article list from Dimensions (or, without a Dimensions API key, the DOI list registered for the ISSN).</p></header>
+    <div class="seg" role="group" aria-label="Journal analysis mode"><button type="button" class="seg-b active" data-jm="one" aria-pressed="true">One journal</button><button type="button" class="seg-b" data-jm="set" aria-pressed="false">Several journals (compare)</button></div>
+    <div id="jnSingle">
+    <form id="jnForm" class="panel">
+      <div class="grid md:grid-cols-12 gap-4">
+        <label class="md:col-span-6"><span class="lbl">Journal ISSN or title</span><input id="jnQ" class="field mono" placeholder="e.g. 0138-9130 or Journal of Documentation" autocomplete="off"></label>
+        <label class="md:col-span-2"><span class="lbl">From year</span><input id="jnFrom" type="number" class="field" placeholder="any"></label><label class="md:col-span-2"><span class="lbl">To year</span><input id="jnTo" type="number" class="field" placeholder="any"></label>
+        <label class="md:col-span-2"><span class="lbl">Articles to analyse</span><select id="jnCap" class="field"><option>200</option><option>500</option><option selected>1000</option><option>2000</option><option>5000</option></select></label>
+      </div>
+      <p class="hint">If the window holds more articles than the limit, an equal number is drawn from each publication year.</p>
+      <p class="hint">Without a Dimensions API key the journal works directly: enter the ISSN (or a title and pick the journal), and the article DOIs of the window are listed from Crossref, the DOI registration agency (DOIs only; front matter such as editorial board and issue information pages is left out). Every metric of every article is then retrieved from Dimensions and Altmetric.</p>
+      <p class="hint jn-imp">Alternatively, search the journal in the <a id="jnDimLink" class="lnk" href="https://app.dimensions.ai/discover/publication" target="_blank" rel="noopener">Dimensions web app</a> (filter Source Title), export the records as CSV and <label class="lnk cursor-pointer">import the Dimensions export<input type="file" id="jnImport" accept=".csv,text/csv" class="sr-only"></label>. The year window and article limit above are applied to the file; every metric is then retrieved for each DOI from Dimensions and Altmetric.</p>
+      <div class="flex flex-wrap items-center gap-3 mt-4 pt-4 border-t"><button id="jnRun" class="btn" type="submit">Analyse</button><button id="jnStop" type="button" class="btn-o hidden">Stop</button><button id="jnRetry" type="button" class="btn-o hidden">Retry failed requests</button><span id="jnEta" class="muted text-sm"></span></div><div id="jnProg" class="mt-4"></div>
+    </form>
+    <div id="jnOut"></div>
+    </div>
+    <div id="jsWrap" class="hidden">
+    <form id="jsForm" class="panel">
+      <div class="grid md:grid-cols-12 gap-4">
+        <label class="md:col-span-7"><span class="lbl">Journals, one per line (ISSN or exact title; up to 60)</span><textarea id="jsList" class="field mono" rows="8" spellcheck="false" placeholder="0022-0418&#10;0024-2535 Library Review&#10;Journal of Librarianship and Information Science"></textarea><span id="jsCount" class="hint block">0 journals in the list</span></label>
+        <div class="md:col-span-5 js-side">
+          <span class="lbl">Build the list</span>
+          <div class="flex flex-wrap gap-2"><button type="button" id="jsPreset" class="btn-o">Load LIS core list (<span id="jsPresetN">0</span>)</button><button type="button" id="jsDoaj" class="btn-o">Add open-access LIS journals from DOAJ</button><button type="button" id="jsEmpty" class="btn-o">Empty the list</button></div>
+          <div class="js-how"><b>How to compare all LIS journals.</b> Load the core list of ISSNs, add the DOAJ titles if open-access journals should be covered, and remove any you do not need. Use <i>Compare journal records</i> first for a fast overview of size, open access and DOAJ status; then run <i>Analyse article samples</i>, which draws an equal, year-stratified sample from every journal and retrieves citations, the Field Citation Ratio and attention for each article.</div>
+        </div>
+        <label class="md:col-span-3"><span class="lbl">From year</span><input id="jsFrom" type="number" class="field"></label>
+        <label class="md:col-span-3"><span class="lbl">To year</span><input id="jsTo" type="number" class="field"></label>
+        <label class="md:col-span-3"><span class="lbl">Articles per journal</span><select id="jsPer" class="field"><option>10</option><option>25</option><option selected>50</option><option>100</option><option>200</option><option>500</option><option>1000</option></select></label>
+      </div>
+      <p id="jsPlan" class="hint"></p>
+      <p class="hint">Without a Dimensions API key both buttons work directly: journal records and year-stratified article DOIs are listed by ISSN from Crossref, the DOI registration agency (DOIs only; front matter left out), and every metric is retrieved from Dimensions and Altmetric. The total is capped at 5,000 articles.</p>
+      <p class="hint jn-imp">Alternatively, export the records of the journals from the <a class="lnk" href="https://app.dimensions.ai/discover/publication" target="_blank" rel="noopener">Dimensions web app</a> as CSV (one file holding several source titles) and <label class="lnk cursor-pointer">import the Dimensions export<input type="file" id="jsImport" accept=".csv,text/csv" class="sr-only"></label>. Records are grouped by source title, the year window is applied, and up to the chosen number of articles per journal are analysed.</p>
+      <div class="flex flex-wrap items-center gap-3 mt-4 pt-4 border-t"><button id="jsQuick" type="button" class="btn-o">Compare journal records</button><button id="jsRun" class="btn" type="submit">Analyse article samples</button><button id="jsStop" type="button" class="btn-o hidden">Stop</button><button id="jsRetry" type="button" class="btn-o hidden">Retry failed requests</button><span id="jsEta" class="muted text-sm" aria-live="polite"></span></div><div id="jsProg" class="mt-4"></div>
+    </form>
+    <div id="jsOut"></div>
+    </div>
+  </section>
+
+  <!-- DISCOVER -->
+  <section id="p-discover" class="page hidden" aria-labelledby="h-disc">
+    <header class="ph"><div><p class="crumb">Data</p><h1 id="h-disc">Dataset builder</h1></div><p class="ph-note">A DOI list from the works on an ORCID record, ready for bulk analysis.</p></header>
+    <form id="discForm" class="panel grid md:grid-cols-12 gap-4">
+      <label class="md:col-span-3"><span class="lbl">Search by</span>
+        <select id="discMode" class="field"><option value="orcid">ORCID iD</option></select></label>
+      <label class="md:col-span-9"><span class="lbl">ORCID iD</span><input id="discQ" class="field" placeholder="e.g. 0000-0002-1825-0097"></label>
+      <label class="md:col-span-3"><span class="lbl">From year</span><input id="discFrom" type="number" class="field" placeholder="2015"></label>
+      <label class="md:col-span-3"><span class="lbl">To year</span><input id="discTo" type="number" class="field" placeholder="2026"></label>
+      <div class="md:col-span-3 md:col-start-10 flex items-end"><button class="btn w-full" type="submit">Search</button></div>
+      <p class="md:col-span-12 muted text-xs">For a topic, journal or institution set, use <button type="button" class="lnk" data-go="dsearch">Dimensions search</button> or paste a DOI list exported from Dimensions or Altmetric Explorer into <button type="button" class="lnk" data-go="batch">Bulk DOI analysis</button>.</p>
+    </form>
+    <div class="flex flex-wrap items-center gap-3 mt-4"><button type="button" id="discSend" class="btn hidden">Analyse selected records</button><button type="button" id="discCsv" class="btn-o hidden">Download list (CSV)</button><span id="discInfo" class="muted text-sm"></span></div>
+    <div id="discOut" class="mt-3"></div>
+  </section>
+
+  <!-- COMPARE -->
+  <section id="p-compare" class="page hidden" aria-labelledby="h-cmp">
+    <header class="ph"><div><p class="crumb">Analyse</p><h1 id="h-cmp">Compare outputs</h1></div><p class="ph-note">Up to six DOIs side by side.</p></header>
+    <div class="panel"><label for="cmpInput" class="lbl">DOIs, one per line</label><textarea id="cmpInput" class="field mono h-28" spellcheck="false"></textarea><button id="cmpRun" class="btn mt-3">Compare</button></div>
+    <div id="cmpOut"></div>
+  </section>
+
+  <!-- ANALYSIS LAB -->
+  <section id="p-lab" class="page hidden" aria-labelledby="h-lab">
+    <header class="ph"><div><p class="crumb">Analyse</p><h1 id="h-lab">Analysis lab</h1></div><p class="ph-note">Statistical analysis of retrieved indicators or of your own spreadsheet, entirely in the browser.</p></header>
+    <div id="labPage" class="panel lab-src">
+      <div><span class="lbl">Data source</span><p class="text-sm muted">Use the outputs retrieved in this session, or upload an Excel workbook exported from SoMeMetric (the Indicators sheet is selected), any CSV or XLSX table, or a saved session file (.json).</p></div>
+      <div class="flex gap-2 flex-wrap items-center"><button class="btn" id="labUseCur">Use current retrieval</button><label class="btn-o" for="labFile">Upload CSV, XLSX or session</label><input id="labFile" type="file" accept=".csv,.xlsx,.xls,.json,.tsv,.txt" class="sr-only"><span id="labSheetWrap" class="hidden"><label for="labSheet" class="lbl inline mr-1">Sheet</label><select id="labSheet" class="field" style="width:auto"></select></span></div>
+    </div>
+    <div id="labHost" class="mt-6"><section class="panel lab-empty"><h3 class="h3">No dataset loaded</h3><p class="muted text-sm mt-2">Six analyses are available: descriptive statistics, Spearman and Pearson correlation with confidence intervals, Mann–Whitney U and Welch t tests, Kruskal–Wallis with Dunn post-hoc tests (Holm correction), chi-square and Fisher exact tests with Cramér's V, and linear regression with HC3 robust standard errors and VIF. Each result comes with a report-ready sentence, a figure (PNG at 300 or 600 dpi) and a CSV file. The same lab is available as a tab after every Bulk DOIs, Author or Journal analysis.</p></section></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="p-about" class="page hidden" aria-labelledby="h-about">
+    <header class="ph"><div><p class="crumb">Data</p><h1 id="h-about">About &amp; citation</h1></div><p class="ph-note">Version 4.9 · December 2026</p></header>
+    <div class="grid2">
+      <section class="panel"><h3 class="h3">About SoMeMetric</h3><p class="text-sm mt-2">SoMeMetric is an open research-impact analytics dashboard. It retrieves citation, field-normalised, readership, attention and open-access indicators for DOIs, authors and journals from open scholarly APIs, and lets researchers analyse, visualise and export the data without a subscription.</p><p class="text-sm mt-3"><b>Designed and developed by Snehasish Paul and Ashish Kumar.</b></p><p class="text-sm mt-1 muted">© 2026 SoMeMetric. All rights reserved, subject to the approved software licence.</p></section>
+      <section class="panel" id="cite"><h3 class="h3">Cite SoMeMetric if you use it</h3><p class="text-sm mt-2">Live application: <a href="https://paulmaababa2.github.io/somemetric/" target="_blank" rel="noopener">https://paulmaababa2.github.io/somemetric/</a></p><p class="lbl mt-3">APA 7</p><p class="cite-box" id="citeApa">Paul, S., &amp; Kumar, A. (2026). <i>SoMeMetric: An open research-impact analytics dashboard</i> (Version 4.9) [Web application]. https://paulmaababa2.github.io/somemetric/</p><div class="flex gap-2 mt-2"><button class="btn-o" data-copy="citeApa">Copy APA 7</button><button class="btn-o" data-copy="citeBib">Copy BibTeX</button></div><p class="lbl mt-4">BibTeX</p><pre class="cite-box mono text-xs" id="citeBib">@software{paul2026somemetric,
+  author  = {Paul, Snehasish and Kumar, Ashish},
+  title   = {SoMeMetric: An open research-impact analytics dashboard},
+  year    = {2026},
+  version = {4.9},
+  url     = {https://paulmaababa2.github.io/somemetric/},
+  note    = {Web application}
+}</pre></section>
+    </div>
+    <section class="panel mt-6" id="disclaimer"><h3 class="h3">Responsible use and disclaimer</h3>
+      <ol class="disc mt-3">
+        <li><b>Use it wisely.</b> Indicators describe attention and citation activity; they do not measure research quality on their own. Decisions about individuals, such as hiring, promotion or funding, should rest on expert qualitative judgement, in line with the principles of responsible research assessment set out in DORA, the Leiden Manifesto and the CoARA agreement.</li>
+        <li><b>Third-party data.</b> Values are retrieved live from independent providers (the Dimensions Metrics and Analytics APIs and Altmetric for indicators; the Dimensions record, DataCite, ORCID and DOAJ for bibliographic and journal metadata; Crossref only for the DOI list of a journal when no Dimensions API key is set). They may be incomplete, delayed or revised by the provider, and coverage differs between sources. Each value is stored with its provider and retrieval time so that it can be checked.</li>
+        <li><b>Scores as published.</b> SoMeMetric computes no attention score of its own. The Altmetric Attention Score and counts are shown exactly as published by Altmetric through its badge, and journal attention is Altmetric's own "Attention Score in Context". Journal indicators are cumulative citations for a sample of articles, not the Journal Impact Factor or CiteScore. SoMeMetric is not affiliated with or endorsed by any data provider.</li>
+        <li><b>Statistics.</b> Analyses in the lab are validated against SciPy and statsmodels, but the choice of test, the handling of skewed count data and the interpretation remain the responsibility of the user. Associations in observational bibliometric data are not causal effects.</li>
+        <li><b>Terms of use.</b> Users are responsible for complying with the terms of use and rate limits of each provider, and for checking the data before publication. The Dimensions Metrics API states that its use is subject to the Dimensions terms (dimensions.ai/policies/terms/metrics) and that use by an unregistered organisation is not authorised; institutional users should register with Dimensions. The Verify with Dimensions tab re-queries Dimensions live and links every output to its Dimensions details page, so that values can be checked at any time.</li>
+        <li><b>Data handling.</b> Requests are sent from your browser directly to the providers. This website has no server-side database; settings and the watchlist are kept in your browser's local storage.</li>
+        <li><b>No warranty.</b> The software is provided as is, without warranty of any kind. The developer accepts no liability for decisions made on the basis of its output.</li>
+      </ol>
+    </section>
+  </section>
+
+  <!-- WATCH -->
+  <section id="p-watch" class="page hidden" aria-labelledby="h-watch">
+    <header class="ph"><div><p class="crumb">Monitor</p><h1 id="h-watch">Watchlist</h1></div><p class="ph-note">Dated snapshots stored in this browser; export as a time series.</p></header>
+    <div class="panel flex flex-wrap gap-3 items-center">
+      <input id="watchAdd" class="field w-72" placeholder="Add a DOI" aria-label="Add a DOI to the watchlist">
+      <button id="watchAddBtn" class="btn-o">Add</button>
+      <button id="watchRefresh" class="btn">Refresh all now</button>
+      <label class="text-sm flex items-center gap-2"><input type="checkbox" id="watchAuto"> Refresh every 15 minutes while open</label>
+      <button id="watchExport" class="btn-o ml-auto">Export time series (Excel)</button>
+    </div>
+    <div id="watchOut"></div>
+  </section>
+
+  <!-- CONSOLE -->
+  <section id="p-console" class="page hidden" aria-labelledby="h-con">
+    <header class="ph"><div><p class="crumb">Data</p><h1 id="h-con">API console</h1></div><p class="ph-note">Raw provider responses with reproducible curl, Python and R code.</p></header>
+    <div class="panel">
+      <div class="grid md:grid-cols-12 gap-3">
+        <label class="md:col-span-4"><span class="lbl">Source</span><select id="conSrc" class="field"></select></label>
+        <label class="md:col-span-6"><span class="lbl">DOI</span><input id="conDoi" class="field mono" value="10.1108/jd-12-2021-0241"></label>
+        <div class="md:col-span-2 flex items-end"><button id="conRun" class="btn w-full">Send request</button></div>
+      </div>
+      <div id="conOut" class="mt-4"></div>
+    </div>
+    <div class="panel mt-6">
+      <div class="flex flex-wrap justify-between items-end gap-3"><div><h2 class="h2">Provider directory</h2><p class="muted text-sm">What each source contributes, whether a key is needed, and a live connectivity test from your browser.</p></div><button id="apiTest" class="btn-o">Test all providers</button></div>
+      <div id="apiTable" class="mt-4 overflow-x-auto"></div>
+    </div>
+  </section>
+
+  <!-- METHOD -->
+  <section id="p-method" class="page hidden" aria-labelledby="h-method">
+    <header class="ph"><div><p class="crumb">Data</p><h1 id="h-method">Methods &amp; settings</h1></div><p class="ph-note">Indicator definitions, score weights, keys and export settings.</p></header>
+    <div class="grid lg:grid-cols-2 gap-6">
+      <div class="panel prose-sp">
+        <h2 class="h2">Indicators: Dimensions and Altmetric only</h2>
+        <p><b>Two indicator providers.</b> Citation indicators come from Dimensions (times cited, recent citations over two years, Field Citation Ratio, Relative Citation Ratio). Attention indicators come from Altmetric. The public Dimensions record of each DOI (badge.dimensions.ai) supplies the bibliographic metadata (title, authors, journal, publication date, PubMed ID), because the Dimensions Metrics API returns numbers without descriptive metadata; DataCite is used only for DataCite DOIs; ORCID supplies lists of identifiers. No other database contributes an indicator, and SoMeMetric computes no attention score of its own.</p>
+        <p><b>Altmetric Attention Score (official).</b> SoMeMetric shows the score published by Altmetric, read from Altmetric's free badge for each DOI (or from the Altmetric API when a key is entered below). It is the same whole number as on the altmetric.com details page and in the Dimensions record. Outputs that Altmetric does not track have no score.</p>
+        <p><b>All 23 Altmetric indicators.</b> Altmetric's badge defines 23 attention sources, and every one is captured: news outlets, book reviews, blogs, policy sources, X users, syllabi, patents, peer review sites, Weibo, Facebook Pages, Wikipedia, Google+, LinkedIn, Reddit, Pinterest, research highlight platforms, Q&amp;A threads, videos, miscellaneous posts, clinical guidelines, Bluesky, podcasts and seminar series. Total mentions, unique accounts and reader counts (Mendeley, CiteULike, Connotea) are recorded as well. Mendeley readership throughout the portal is the count reported by Altmetric.</p>
+        <p><b>Journal attention (Altmetric).</b> Altmetric publishes, on the public details page of every tracked output, an "Attention Score in Context": the output's rank and percentile among all outputs from the same journal, the number of the journal's outputs it tracks and their mean Attention Score, and the same comparisons for outputs of similar age (six weeks either side). SoMeMetric reads these figures as published (through the relay, because altmetric.com does not allow browsers to read the page directly) and shows them on every output and journal profile; Altmetric calculates them when an output was last mentioned. Journal profiles and the journal comparison also summarise the official Altmetric data of the analysed articles: the share tracked, mean and median Attention Score, and the share mentioned in each of the 23 sources.</p>
+        <p>Scholarly impact (citations, FCR, RCR) is kept separate from attention and is never folded into a score.</p>
+        <h3 class="h3 mt-6">Dimensions search</h3>
+        <p>DOI and PubMed ID look-ups use the free Dimensions Metrics API (times cited, recent citations over two years, Field Citation Ratio and Relative Citation Ratio). Keyword and ORCID searches use the Dimensions Analytics API (DSL v2): keywords are matched in the chosen search index (title and abstract by default), and an ORCID iD is first resolved to the Dimensions researcher profile linked to it, whose attributed publications are then retrieved. The Analytics API needs your own Dimensions API key and a relay, because it does not accept calls from web pages. No other database contributes to these results; when the ORCID record is used as a fallback, only its list of identifiers is taken from ORCID.</p>
+        <h3 class="h3 mt-6">Scopus Author and Organization ID</h3>
+        <p>The Scopus page accepts a Scopus Author ID, a Scopus Organization (Affiliation) ID or a Scopus export (CSV, RIS or BibTeX). Scopus values come from Elsevier's Author Retrieval, Affiliation Retrieval and Scopus Search APIs; without an Elsevier key only the identifier and the profile link are returned, and counts need an institutional Scopus entitlement. Without a key, an author is traced through the public ORCID record that lists the Scopus Author ID, and an organisation through ROR and Wikidata. Records in an imported file are read in the browser; only records with a DOI can be analysed. Scopus counts are shown only on that page and in its downloads, labelled with their source, and are never mixed with the Dimensions indicators. The DOIs found can be passed to the batch workbench for live Dimensions and Altmetric indicators.</p>
+        <h3 class="h3 mt-6">Reading the indicators</h3>
+        <ul class="list-disc pl-5 text-sm space-y-1">
+          <li><b>Field Citation Ratio (FCR)</b>: citations relative to the average for outputs of the same field and year in Dimensions; 1.0 is average.</li>
+          <li><b>Relative Citation Ratio (RCR)</b>: available for PubMed-indexed outputs; 1.0 equals the NIH-funded median.</li>
+          <li><b>Percentile in journal (Altmetric)</b>: share of the journal's tracked outputs that scored the same or lower, as stated by Altmetric.</li>
+          <li>All citation counts are Dimensions counts; they differ from other indexes because coverage differs.</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h2 class="h2">Settings</h2>
+        <p class="muted text-sm">Everything works without keys. Values are stored only in this browser.</p>
+        <label class="block mt-4"><span class="lbl">Contact e-mail (optional, kept in this browser only)</span><input id="setEmail" class="field" placeholder="name@university.ac.in"></label>
+        <div class="grid sm:grid-cols-2 gap-3 mt-3">
+          <label><span class="lbl">Figure palette</span><select id="setPal" class="field"></select></label>
+          <label><span class="lbl">Default figure resolution</span><select id="setDpi" class="field"><option value="300">300 dpi</option><option value="600">600 dpi</option><option value="1200">1200 dpi (line art)</option></select></label>
+        </div>
+        <label class="block mt-3"><span class="lbl">Altmetric API key (optional, only if your institution licenses it)</span><input id="setAlt" class="field mono" placeholder="optional"></label>
+        <fieldset class="ds-set mt-4"><legend class="lbl">Relay: Dimensions keyword and ORCID search, Altmetric journal context</legend>
+          <label class="block"><span class="lbl">Relay URL</span><input id="setDimProxy" class="field mono" placeholder="https://dimensions-relay.your-name.workers.dev" autocomplete="off"></label>
+          <label class="block mt-3"><span class="lbl">Dimensions API key (leave empty if the relay holds the key)</span><input id="setDimKey" type="password" class="field mono" placeholder="optional" autocomplete="off"></label>
+          <div class="flex flex-wrap items-center gap-3 mt-3"><button type="button" id="setDimTest" class="btn-o">Test connection</button><span id="setDimMsg" class="muted text-sm" aria-live="polite"></span></div>
+          <p class="muted text-xs mt-2">The Dimensions Analytics API does not accept calls made directly from a web page, so requests pass through a relay that you deploy yourself (a free Cloudflare Worker; see <code>proxy/README.md</code>). The key stays in this browser or in the relay and is sent only to Dimensions. DOI and PMID look-ups use the free Dimensions Metrics API and need neither. The same relay reads Altmetric's public details pages (GET /altmetric/details) for the journal context; no key is needed for that.</p>
+        </fieldset>
+        <fieldset class="ds-set mt-4"><legend class="lbl">Scopus (Elsevier)</legend>
+          <label class="block"><span class="lbl">Elsevier API key (from dev.elsevier.com)</span><input id="setElsKey" type="password" class="field mono" placeholder="optional" autocomplete="off"></label>
+          <label class="block mt-3"><span class="lbl">Elsevier institution token (only if Elsevier issued one to your library)</span><input id="setElsInst" type="password" class="field mono" placeholder="optional" autocomplete="off"></label>
+          <div class="flex flex-wrap items-center gap-3 mt-3"><button type="button" id="setElsTest" class="btn-o">Test Scopus access</button><span id="setElsMsg" class="muted text-sm" aria-live="polite"></span></div>
+          <label class="block mt-4"><span class="lbl">My institution, for "Authors at my Institution" in the Explorer-style file (separate name variants with semicolons)</span><input id="setInst" class="field" placeholder="Indian Institute of Technology Delhi; Indian Institute of Technology, Delhi; IIT Delhi" autocomplete="off"></label>
+          <p class="muted text-xs mt-2">Scopus is called directly from this page. An Elsevier key alone opens only identifiers and profile links; counts and document lists also need a Scopus entitlement, which Elsevier grants to requests from a subscribing institution's network or carrying the institution token. Keys are kept in this browser and sent only to Elsevier.</p>
+        </fieldset>
+        <div class="mt-4 flex gap-2"><button id="setSave" class="btn">Save settings</button></div>
+        <h3 class="h3 mt-6">Citing the data</h3>
+        <p class="text-sm">Report every value with its provider and retrieval date, for example: "Citation counts and Field Citation Ratios were obtained from the Dimensions Metrics API and Altmetric Attention Scores and mention counts from Altmetric (retrieved 23 December 2026)". The batch workbench writes a ready methods paragraph into the Summary sheet. Each provider's terms of use apply to the data it returns.</p>
+      </div>
+    </div>
+    <div class="panel mt-6"><h2 class="h2">Data dictionary</h2><div id="dictTable" class="mt-3 overflow-x-auto" tabindex="0" role="region" aria-label="Data dictionary table"></div></div>
+  </section>
+
+  <footer class="foot" role="contentinfo">
+    <div class="foot-top"><span class="foot-brand"><svg class="logo-mark" viewBox="0 0 40 40" width="30" height="30" aria-hidden="true" focusable="false"><g fill="none" stroke-width="4.2" stroke-linecap="round"><path d="M20 3.5 34.3 11.75" stroke="#2f80c3"/><path d="M34.3 11.75v16.5" stroke="#27b0e6"/><path d="M34.3 28.25 20 36.5" stroke="#7ab51d"/><path d="M20 36.5 5.7 28.25" stroke="#f2a900"/><path d="M5.7 28.25v-16.5" stroke="#e8662b"/><path d="M5.7 11.75 20 3.5" stroke="#c2185b"/></g><path d="M10.5 21h4.2l2.6-6.4 4.3 11.4 2.7-6.4h5.2" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>SoMeMetric</b><small>Research impact analytics from Dimensions and Altmetric</small></span></span></div>
+    <div class="foot-row"><span>Designed and developed by <b>Snehasish Paul</b> and <b>Ashish Kumar</b></span><span>© 2026 SoMeMetric. All rights reserved, subject to the approved software licence.</span><span><a href="#disclaimer" data-go="about">Responsible use and disclaimer</a></span></div>
+    <div class="foot-cite"><span class="foot-h">Cite SoMeMetric if you use it · APA 7</span><span id="footApa">Paul, S., &amp; Kumar, A. (2026). <i>SoMeMetric: An open research-impact analytics dashboard</i> (Version 4.9) [Web application]. https://paulmaababa2.github.io/somemetric/</span><button type="button" class="foot-copy" data-copy="footApa" aria-label="Copy the APA 7 citation">Copy</button></div>
+    <p class="foot-note">Designed and developed for research use; use it wisely. Values are retrieved live from third-party providers, and coverage and update cycles differ by provider.</p>
+  </footer>
+  </main>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<dialog id="clrDlg" aria-labelledby="clrH">
+  <h2 id="clrH" class="h3">Clear data</h2>
+  <p class="muted text-sm mt-1">Choose what to remove from this browser. Nothing is stored on any server.</p>
+  <label class="clr-o"><input type="checkbox" id="clrRes" checked><span><b>Results and figures</b><small>Retrieved records, overviews, figures, verification and lab results of this session</small></span></label>
+  <label class="clr-o"><input type="checkbox" id="clrInp"><span><b>Entered queries</b><small>DOI lists, ORCID iDs, ISSNs and the journal list</small></span></label>
+  <label class="clr-o"><input type="checkbox" id="clrWatch"><span><b>Watchlist</b><small>All tracked DOIs and their dated snapshots</small></span></label>
+  <label class="clr-o"><input type="checkbox" id="clrSet"><span><b>Settings and keys</b><small>Contact e-mail, optional API keys, palette, resolution and score weights</small></span></label>
+  <div class="flex justify-end gap-2 mt-4"><button type="button" id="clrCancel" class="btn-o">Cancel</button><button type="button" id="clrGo" class="btn">Clear selected</button></div>
+</dialog>
+<script src="assets/core.js?v=82" defer></script>
+<script src="assets/analytics.js?v=82" defer></script>
+<script src="assets/exportfmt.js?v=82" defer></script>
+<script src="assets/worldmap.js?v=82" defer></script>
+<script src="assets/population.js?v=82" defer></script>
+<script src="assets/xdemo.js?v=82" defer></script>
+<script src="assets/ui.js?v=82" defer></script>
+<script src="assets/jlist.js?v=82" defer></script>
+<script src="assets/entity.js?v=82" defer></script>
+<script src="assets/stats.js?v=82" defer></script>
+<script src="assets/lab.js?v=82" defer></script>
+<script src="assets/verify.js?v=82" defer></script>
+<script src="assets/lis_journals.js?v=82" defer></script>
+<script src="assets/journals.js?v=82" defer></script>
+<script src="assets/for2020.js?v=82" defer></script>
+<script src="assets/dimsearch.js?v=82" defer></script>
+<script src="assets/ids.js?v=82" defer></script>
+</body>
+</html>

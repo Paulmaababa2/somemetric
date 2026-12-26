@@ -1,0 +1,1471 @@
+{
+"retrieved": "2026-12-23",
+"note": "Official Altmetric badge data (raw score) and the public altmetric.com details page (displayed score) for 160 DOIs, retrieved live on 23 December 2026.",
+"records": [
+{
+"doi": "10.1007/s11192-024-05199-6",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1007/s11192-024-05198-7",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1007/s11192-024-05208-8",
+"badge_raw": 1,
+"badge_score": 1,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 1,
+"altmetric_com_summary": "1 Bluesky user"
+},
+{
+"doi": "10.1007/s11192-024-05210-0",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1007/s11192-024-05188-9",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1007/s11192-024-05190-1",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1007/s11192-024-05204-y",
+"badge_raw": 26.55,
+"badge_score": 27,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 27,
+"altmetric_com_summary": "6 X users, 6 Bluesky users and 2 blogs"
+},
+{
+"doi": "10.1007/s11192-024-05193-y",
+"badge_raw": 10.35,
+"badge_score": 11,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 11,
+"altmetric_com_summary": "4 X users, 1 blog and 1 Bluesky user"
+},
+{
+"doi": "10.1007/s11192-024-05189-8",
+"badge_raw": 5,
+"badge_score": 5,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 5,
+"altmetric_com_summary": "1 blog"
+},
+{
+"doi": "10.1007/s11192-024-05187-w",
+"badge_raw": 0.5,
+"badge_score": 1,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 1,
+"altmetric_com_summary": "1 X user"
+},
+{
+"doi": "10.1007/s11192-024-05177-y",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1007/s11192-024-05179-w",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1007/s11192-024-05163-4",
+"badge_raw": 97.00000000000003,
+"badge_score": 98,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 98,
+"altmetric_com_summary": "79 X users, 14 Bluesky users and 4 blogs"
+},
+{
+"doi": "10.1007/s11192-024-05145-6",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1007/s11192-024-05172-3",
+"badge_raw": 0.75,
+"badge_score": 1,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 1,
+"altmetric_com_summary": "2 X users"
+},
+{
+"doi": "10.1002/asi.24977",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1002/asi.24905",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1002/asi.24797",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1002/asi.24970",
+"badge_raw": 1,
+"badge_score": 1,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 1,
+"altmetric_com_summary": "1 Bluesky user"
+},
+{
+"doi": "10.1002/asi.24968",
+"badge_raw": 13.25,
+"badge_score": 14,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 14,
+"altmetric_com_summary": "4 Bluesky users and 1 news outlet"
+},
+{
+"doi": "10.1002/asi.24962",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "200",
+"altmetric_com_score": 0,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1002/asi.24960",
+"badge_raw": 1.5,
+"badge_score": 2,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 2,
+"altmetric_com_summary": "2 X users"
+},
+{
+"doi": "10.1002/asi.24957",
+"badge_raw": 9,
+"badge_score": 9,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 9,
+"altmetric_com_summary": "4 X users and 1 blog"
+},
+{
+"doi": "10.1002/asi.24952",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1002/asi.24950",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1002/asi.24788",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1002/asi.24947",
+"badge_raw": 3,
+"badge_score": 3,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 3,
+"altmetric_com_summary": "1 Wikipedia page"
+},
+{
+"doi": "10.1002/asi.24787",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1002/asi.24939",
+"badge_raw": 6.1,
+"badge_score": 7,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 7,
+"altmetric_com_summary": "10 X users and 1 Facebook page"
+},
+{
+"doi": "10.1002/asi.24936",
+"badge_raw": 0.5,
+"badge_score": 1,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 1,
+"altmetric_com_summary": "1 X user"
+},
+{
+"doi": "10.1108/jd-09-2023-0185",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1108/jd-03-2023-0044",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "200",
+"altmetric_com_score": 0,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1108/jd-05-2022-0116",
+"badge_raw": 38.5,
+"badge_score": 39,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 39,
+"altmetric_com_summary": "7 X users, 3 news outlets and 1 blog"
+},
+{
+"doi": "10.1108/jd-07-2018-0104",
+"badge_raw": 1.5,
+"badge_score": 2,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 2,
+"altmetric_com_summary": "2 X users"
+},
+{
+"doi": "10.1108/jd-06-2021-0113",
+"badge_raw": 1,
+"badge_score": 1,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 1,
+"altmetric_com_summary": "1 X user"
+},
+{
+"doi": "10.1108/jd-08-2021-0148",
+"badge_raw": 6.949999999999999,
+"badge_score": 7,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 7,
+"altmetric_com_summary": "9 X users"
+},
+{
+"doi": "10.1108/jd-05-2018-0080",
+"badge_raw": 1,
+"badge_score": 1,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 1,
+"altmetric_com_summary": "2 X users"
+},
+{
+"doi": "10.1108/jd-05-2022-0106",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1108/jd-06-2022-0138",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1108/jd-02-2021-0039",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1108/jd-08-2020-0129",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1108/jd-09-2021-0189",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "200",
+"altmetric_com_score": 0,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1108/jd-06-2024-0126",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1108/jd-04-2024-0093",
+"badge_raw": 0.25,
+"badge_score": 1,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 1,
+"altmetric_com_summary": "1 Bluesky user"
+},
+{
+"doi": "10.1108/jd-04-2020-0064",
+"badge_raw": 3.7,
+"badge_score": 4,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 4,
+"altmetric_com_summary": "5 X users"
+},
+{
+"doi": "10.5860/crl.80.4.578",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.5860/crl.79.5.697",
+"badge_raw": 3.45,
+"badge_score": 4,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 4,
+"altmetric_com_summary": "5 X users and 1 Facebook page"
+},
+{
+"doi": "10.5860/crl.81.3.345",
+"badge_raw": 0.75,
+"badge_score": 1,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 1,
+"altmetric_com_summary": "1 X user and 1 Facebook page"
+},
+{
+"doi": "10.5860/crl.81.2.320",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.5860/crl.79.2.291",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.5860/crl.83.3.474",
+"badge_raw": 24.15,
+"badge_score": 25,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 25,
+"altmetric_com_summary": "11 X users, 3 blogs and 1 Facebook page"
+},
+{
+"doi": "10.5860/crl.81.7.1095",
+"badge_raw": 10.35,
+"badge_score": 11,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 11,
+"altmetric_com_summary": "5 X users, 1 blog and 1 Facebook page"
+},
+{
+"doi": "10.5860/crl.79.6.785",
+"badge_raw": 25.5,
+"badge_score": 26,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 26,
+"altmetric_com_summary": "9 X users, 2 blogs and 2 Facebook pages"
+},
+{
+"doi": "10.5860/crl.82.4.616",
+"badge_raw": 1,
+"badge_score": 1,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 1,
+"altmetric_com_summary": "1 X user"
+},
+{
+"doi": "10.5860/crl.80.7.1059",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.5860/crl.80.7.903",
+"badge_raw": 5.25,
+"badge_score": 6,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 6,
+"altmetric_com_summary": "6 X users, 1 Facebook page and 1 Bluesky user"
+},
+{
+"doi": "10.5860/crl.79.2.295",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.5860/crl.82.1.2",
+"badge_raw": 2.5,
+"badge_score": 3,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 3,
+"altmetric_com_summary": "3 X users, 1 Facebook page and 1 Redditor"
+},
+{
+"doi": "10.5860/crl.80.5.694",
+"badge_raw": 27.25,
+"badge_score": 28,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 28,
+"altmetric_com_summary": "8 X users, 4 blogs and 1 Facebook page"
+},
+{
+"doi": "10.5860/crl.79.7.895",
+"badge_raw": 8,
+"badge_score": 8,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 8,
+"altmetric_com_summary": "2 Facebook pages, 1 blog and 1 X user"
+},
+{
+"doi": "10.1108/lht-03-2020-0065",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1108/lht-06-2021-0180",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1108/lht-02-2023-0074",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1108/lht-03-2021-0085",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1108/lht-09-2020-0218",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1108/lht-04-2022-0188",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1108/lht-11-2017-0232",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1108/lht-03-2023-0129",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1108/lht-01-2021-0036",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1108/lht-04-2020-0102",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1108/lht-12-2021-0485",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1108/lht-06-2022-0284",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1108/lht-06-2017-0127",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1108/lht-05-2019-0101",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1108/lht-10-2021-0354",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.14429/djlit.38.4.12511",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.14429/djlit.38.5.11191",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.14429/djlit.39.2.14000",
+"badge_raw": 12.5,
+"badge_score": 13,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 13,
+"altmetric_com_summary": "2 blogs and 1 X user"
+},
+{
+"doi": "10.14429/djlit.42.3.17796",
+"badge_raw": 1.85,
+"badge_score": 2,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 2,
+"altmetric_com_summary": "2 X users"
+},
+{
+"doi": "10.14429/djlit.44.6.19890",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.14429/djlit.44.5.18850",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.14429/djlit.44.3.19507",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.14429/djlit.39.3.14036",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.14429/djlit.39.06.15299",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.14429/djlit.38.2.10890",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.14429/djlit.39.06.14807",
+"badge_raw": 5.8999999999999995,
+"badge_score": 6,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 6,
+"altmetric_com_summary": "9 X users"
+},
+{
+"doi": "10.14429/djlit.40.02.15461",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.14429/djlit.40.05.16330",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.14429/djlit.44.2.18976",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.14429/djlit.40.02.14958",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "200",
+"altmetric_com_score": 0,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1038/d41586-023-03273-2",
+"badge_raw": 0.75,
+"badge_score": 1,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 1,
+"altmetric_com_summary": "2 X users"
+},
+{
+"doi": "10.1038/d41586-021-03685-y",
+"badge_raw": 5.5,
+"badge_score": 6,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 6,
+"altmetric_com_summary": "11 X users and 1 Redditor"
+},
+{
+"doi": "10.1038/d41586-019-01601-z",
+"badge_raw": 57.55000000000002,
+"badge_score": 58,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 58,
+"altmetric_com_summary": "93 X users, 8 Facebook pages and 2 Redditors"
+},
+{
+"doi": "10.1038/d41586-024-00177-7",
+"badge_raw": 89.25,
+"badge_score": 90,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 90,
+"altmetric_com_summary": "77 X users, 5 news outlets and 3 Redditors"
+},
+{
+"doi": "10.1038/d41586-018-04984-7",
+"badge_raw": 5.05,
+"badge_score": 6,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 6,
+"altmetric_com_summary": "7 X users"
+},
+{
+"doi": "10.1038/d41586-019-03712-z",
+"badge_raw": 0.75,
+"badge_score": 1,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 1,
+"altmetric_com_summary": "3 Redditors"
+},
+{
+"doi": "10.1038/d41586-024-02861-0",
+"badge_raw": 499.5,
+"badge_score": 500,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 500,
+"altmetric_com_summary": "64 news outlets and 1 X user"
+},
+{
+"doi": "10.1038/d41586-021-01293-4",
+"badge_raw": 4.75,
+"badge_score": 5,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 5,
+"altmetric_com_summary": "8 X users, 2 Redditors and 1 Facebook page"
+},
+{
+"doi": "10.1038/d41586-023-03569-3",
+"badge_raw": 129.2,
+"badge_score": 130,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 130,
+"altmetric_com_summary": "52 X users, 11 news outlets and 4 Redditors"
+},
+{
+"doi": "10.1038/d41586-019-02657-7",
+"badge_raw": 29.250000000000007,
+"badge_score": 30,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 30,
+"altmetric_com_summary": "50 X users, 5 Redditors and 1 Facebook page"
+},
+{
+"doi": "10.1038/d41586-021-03013-4",
+"badge_raw": 19.6,
+"badge_score": 20,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 20,
+"altmetric_com_summary": "18 X users, 1 news outlet and 1 Facebook page"
+},
+{
+"doi": "10.1038/d41586-024-00502-0",
+"badge_raw": 239.4,
+"badge_score": 240,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 240,
+"altmetric_com_summary": "152 X users, 20 news outlets and 4 Facebook pages"
+},
+{
+"doi": "10.1038/d41586-023-02591-9",
+"badge_raw": 23.9,
+"badge_score": 24,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 24,
+"altmetric_com_summary": "43 X users, 2 Facebook pages and 1 Bluesky user"
+},
+{
+"doi": "10.1038/d41586-020-02632-7",
+"badge_raw": 74.65000000000002,
+"badge_score": 75,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 75,
+"altmetric_com_summary": "111 X users, 5 Redditors and 1 blog"
+},
+{
+"doi": "10.1038/d41586-022-03780-8",
+"badge_raw": 7,
+"badge_score": 7,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 7,
+"altmetric_com_summary": "1 news outlet"
+},
+{
+"doi": "10.1371/journal.pone.0199856",
+"badge_raw": 0.5,
+"badge_score": 1,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 1,
+"altmetric_com_summary": "1 X user"
+},
+{
+"doi": "10.1371/journal.pone.0246397",
+"badge_raw": 0.5,
+"badge_score": 1,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 1,
+"altmetric_com_summary": "1 X user"
+},
+{
+"doi": "10.1371/journal.pone.0231244",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1371/journal.pone.0301928",
+"badge_raw": 0.5,
+"badge_score": 1,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 1,
+"altmetric_com_summary": "1 X user and 1 Redditor"
+},
+{
+"doi": "10.1371/journal.pone.0199580",
+"badge_raw": 5.2,
+"badge_score": 6,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 6,
+"altmetric_com_summary": "5 X users and 1 Bluesky user"
+},
+{
+"doi": "10.1371/journal.pone.0212672",
+"badge_raw": 4.25,
+"badge_score": 5,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 5,
+"altmetric_com_summary": "1 X user, 1 Redditor and 1 clinical guideline source"
+},
+{
+"doi": "10.1371/journal.pone.0232530",
+"badge_raw": 0.75,
+"badge_score": 1,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 1,
+"altmetric_com_summary": "1 X user and 1 Facebook page"
+},
+{
+"doi": "10.1371/journal.pone.0281311",
+"badge_raw": 0.25,
+"badge_score": 1,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 1,
+"altmetric_com_summary": "1 X user"
+},
+{
+"doi": "10.1371/journal.pone.0211705",
+"badge_raw": 2,
+"badge_score": 2,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 2,
+"altmetric_com_summary": "4 X users"
+},
+{
+"doi": "10.1371/journal.pone.0205915",
+"badge_raw": 1.5,
+"badge_score": 2,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 2,
+"altmetric_com_summary": "2 X users"
+},
+{
+"doi": "10.1371/journal.pone.0224474",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1371/journal.pone.0197471",
+"badge_raw": 1.5,
+"badge_score": 2,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 2,
+"altmetric_com_summary": "2 X users"
+},
+{
+"doi": "10.1371/journal.pone.0311023",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "200",
+"altmetric_com_score": 0,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1371/journal.pone.0247325",
+"badge_raw": 0.25,
+"badge_score": 1,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 1,
+"altmetric_com_summary": "1 X user"
+},
+{
+"doi": "10.1371/journal.pone.0221752",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "200",
+"altmetric_com_score": 0,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1016/j.acalib.2022.102654",
+"badge_raw": 1,
+"badge_score": 1,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 1,
+"altmetric_com_summary": "1 X user"
+},
+{
+"doi": "10.1016/j.acalib.2021.102436",
+"badge_raw": 5.5,
+"badge_score": 6,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 6,
+"altmetric_com_summary": "11 X users and 1 Redditor"
+},
+{
+"doi": "10.1016/j.acalib.2021.102476",
+"badge_raw": 0.5,
+"badge_score": 1,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 1,
+"altmetric_com_summary": "1 X user"
+},
+{
+"doi": "10.1016/j.acalib.2020.102261",
+"badge_raw": 2.5,
+"badge_score": 3,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 3,
+"altmetric_com_summary": "3 X users"
+},
+{
+"doi": "10.1016/j.acalib.2021.102335",
+"badge_raw": 1,
+"badge_score": 1,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 1,
+"altmetric_com_summary": "1 X user"
+},
+{
+"doi": "10.1016/j.acalib.2021.102363",
+"badge_raw": 1,
+"badge_score": 1,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 1,
+"altmetric_com_summary": "2 X users"
+},
+{
+"doi": "10.1016/j.acalib.2022.102553",
+"badge_raw": 4.7,
+"badge_score": 5,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 5,
+"altmetric_com_summary": "5 X users"
+},
+{
+"doi": "10.1016/s0099-1333(24)00033-8",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1016/j.acalib.2020.102282",
+"badge_raw": 25.95,
+"badge_score": 26,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 26,
+"altmetric_com_summary": "14 X users, 2 blogs and 1 Wikipedia page"
+},
+{
+"doi": "10.1016/j.acalib.2024.102960",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1016/j.acalib.2020.102200",
+"badge_raw": 5,
+"badge_score": 5,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 5,
+"altmetric_com_summary": "1 blog"
+},
+{
+"doi": "10.1016/j.acalib.2017.12.015",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1016/j.acalib.2019.07.004",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1016/j.acalib.2021.102455",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1016/j.acalib.2022.102624",
+"badge_raw": 1.85,
+"badge_score": 2,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 2,
+"altmetric_com_summary": "2 X users"
+},
+{
+"doi": "10.1177/0961000620965668",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1177/0961000621992806",
+"badge_raw": 1.85,
+"badge_score": 2,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 2,
+"altmetric_com_summary": "2 X users"
+},
+{
+"doi": "10.1177/09610006221104809",
+"badge_raw": 1,
+"badge_score": 1,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 1,
+"altmetric_com_summary": "1 X user"
+},
+{
+"doi": "10.1177/0961000620919789",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1177/0961000621992810",
+"badge_raw": 3,
+"badge_score": 3,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 3,
+"altmetric_com_summary": "4 Wikipedia pages"
+},
+{
+"doi": "10.1177/0961000620902247",
+"badge_raw": 8.25,
+"badge_score": 9,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 9,
+"altmetric_com_summary": "2 X users, 1 blog and 1 Facebook page"
+},
+{
+"doi": "10.1177/0961000620967736",
+"badge_raw": 12.05,
+"badge_score": 13,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 13,
+"altmetric_com_summary": "6 X users and 1 blog"
+},
+{
+"doi": "10.1177/09610006221090954",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1177/0961000620981611",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1177/09610006211052084",
+"badge_raw": 1,
+"badge_score": 1,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 1,
+"altmetric_com_summary": "2 Redditors and 1 X user"
+},
+{
+"doi": "10.1177/0961000620938129",
+"badge_raw": 0.5,
+"badge_score": 1,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 1,
+"altmetric_com_summary": "1 X user"
+},
+{
+"doi": "10.1177/09610006241252661",
+"badge_raw": 17.5,
+"badge_score": 18,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 18,
+"altmetric_com_summary": "3 blogs and 1 X user"
+},
+{
+"doi": "10.1177/09610006241261383",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1177/0961000618810589",
+"badge_raw": null,
+"badge_score": null,
+"badge_status": "No Altmetric attention recorded",
+"altmetric_com_http": "404",
+"altmetric_com_score": null,
+"altmetric_com_summary": ""
+},
+{
+"doi": "10.1177/0961000620917720",
+"badge_raw": 1,
+"badge_score": 1,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 1,
+"altmetric_com_summary": "1 X user"
+},
+{
+"doi": "10.1038/nature12373",
+"badge_raw": 239,
+"badge_score": 239,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 239,
+"altmetric_com_summary": "43 X users, 23 patents and 16 news outlets"
+},
+{
+"doi": "10.1056/nejmoa2034577",
+"badge_raw": 31956.749999996144,
+"badge_score": 31957,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 31957,
+"altmetric_com_summary": "38,127 X users, 2,521 Redditors and 926 Bluesky users"
+},
+{
+"doi": "10.1038/s41586-020-2649-2",
+"badge_raw": 1637.7999999999874,
+"badge_score": 1638,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 1638,
+"altmetric_com_summary": "4,257 X users, 37 patents and 22 Redditors"
+},
+{
+"doi": "10.1126/science.aaa8415",
+"badge_raw": 470.6,
+"badge_score": 471,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 471,
+"altmetric_com_summary": "103 X users, 57 patents and 35 news outlets"
+},
+{
+"doi": "10.1016/s0140-6736(20)30183-5",
+"badge_raw": 13716.550000000647,
+"badge_score": 13717,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 13717,
+"altmetric_com_summary": "12,113 X users, 669 news outlets and 391 patents"
+},
+{
+"doi": "10.1038/s41586-021-03819-2",
+"badge_raw": 4435.099999999976,
+"badge_score": 4436,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 4436,
+"altmetric_com_summary": "3,927 X users, 431 patents and 263 news outlets"
+},
+{
+"doi": "10.1371/journal.pmed.0020124",
+"badge_raw": 11922.450000000234,
+"badge_score": 11923,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 11923,
+"altmetric_com_summary": "9,030 X users, 1,639 Redditors and 414 Facebook pages"
+},
+{
+"doi": "10.1108/jd-12-2021-0241",
+"badge_raw": 1.35,
+"badge_score": 2,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 2,
+"altmetric_com_summary": "2 X users"
+},
+{
+"doi": "10.1056/nejmoa2002032",
+"badge_raw": 9116.249999999962,
+"badge_score": 9117,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 9117,
+"altmetric_com_summary": "16,869 X users, 475 news outlets and 377 Redditors"
+},
+{
+"doi": "10.1038/nature14539",
+"badge_raw": 1673.0500000000002,
+"badge_score": 1674,
+"badge_status": "ok",
+"altmetric_com_http": "200",
+"altmetric_com_score": 1674,
+"altmetric_com_summary": "561 X users, 532 patents and 124 Wikipedia pages"
+}
+],
+"nature12373_info": {
+"score": 239,
+"altmetric_id": 1660635,
+"details_url": "https://www.altmetric.com/details.php?citation_id=1660635",
+"cited_by_tweeters_count": 43,
+"cited_by_msm_count": 16,
+"cited_by_feeds_count": 8,
+"cited_by_patents_count": 23,
+"cited_by_wikipedia_count": 3,
+"cited_by_fbwalls_count": 6,
+"cited_by_rdts_count": 2,
+"cited_by_bluesky_count": 1,
+"cited_by_gplus_count": 12,
+"cited_by_posts_count": 124,
+"cited_by_accounts_count": 114
+},
+"nature12373_plumx": {
+"news": 1,
+"blogs": 0,
+"policy": 5,
+"patents": 2,
+"wikipedia": 4,
+"facebook": 94,
+"mendeley": 1598
+}
+}

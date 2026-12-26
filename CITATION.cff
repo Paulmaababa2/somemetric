@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "SoMeMetric: An open research-impact analytics dashboard"
+version: "4.9"
+date-released: "2026-12-25"
+authors:
+  - family-names: Paul
+    given-names: Snehasish
+  - family-names: Kumar
+    given-names: Ashish
+url: "https://paulmaababa2.github.io/somemetric/"
+keywords:
+  - bibliometrics
+  - altmetrics
+  - research evaluation
+  - scholarly communication
+  - social media metrics

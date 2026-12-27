@@ -1,0 +1,176 @@
+{
+ "_note": "Parser test cases. Field names follow Elsevier's published view tables (dev.elsevier.com: Scopus Search, Author Retrieval and Affiliation Retrieval views) and the Web of Science Starter API OpenAPI schema (Document, DocumentsList). All numbers, names and identifiers below are synthetic test values, not data from Scopus or Web of Science.",
+ "author_metrics": {
+  "author-retrieval-response": [
+   {
+    "@status": "found",
+    "h-index": "4",
+    "coauthor-count": "9",
+    "coredata": {
+     "prism:url": "https://api.elsevier.com/content/author/author_id/1000000001",
+     "dc:identifier": "AUTHOR_ID:1000000001",
+     "document-count": "12",
+     "cited-by-count": "30",
+     "citation-count": "41"
+    }
+   }
+  ]
+ },
+ "author_light": {
+  "author-retrieval-response": [
+   {
+    "coredata": {
+     "dc:identifier": "AUTHOR_ID:1000000001",
+     "eid": "9-s2.0-1000000001",
+     "link": [
+      {
+       "@href": "https://www.scopus.com/authid/detail.uri?authorId=1000000001",
+       "@rel": "scopus-author"
+      }
+     ]
+    },
+    "preferred-name": {
+     "surname": "Surname",
+     "given-name": "Given",
+     "initials": "G."
+    },
+    "affiliation-current": {
+     "affiliation-name": "Test University",
+     "affiliation-city": "Delhi",
+     "affiliation-country": "India"
+    }
+   }
+  ]
+ },
+ "affiliation_light": {
+  "affiliation-retrieval-response": {
+   "coredata": {
+    "dc:identifier": "AFFILIATION_ID:60000001",
+    "eid": "10-s2.0-60000001",
+    "link": [
+     {
+      "@href": "https://www.scopus.com/affil/profile.uri?afid=60000001",
+      "@rel": "scopus-affiliation"
+     }
+    ]
+   },
+   "affiliation-name": "Test University",
+   "city": "Delhi",
+   "country": "India",
+   "author-count": "100",
+   "document-count": "250"
+  }
+ },
+ "scopus_search": {
+  "search-results": {
+   "opensearch:totalResults": "3",
+   "entry": [
+    {
+     "dc:identifier": "SCOPUS_ID:85000000001",
+     "eid": "2-s2.0-85000000001",
+     "dc:title": "Synthetic title one",
+     "prism:publicationName": "Test Journal",
+     "prism:issn": "00000000",
+     "prism:coverDate": "2021-05-01",
+     "prism:doi": "10.1234/ABC.DEF",
+     "citedby-count": "5",
+     "subtypeDescription": "Article",
+     "dc:creator": "Surname G.",
+     "openaccessFlag": true,
+     "link": [
+      {
+       "@href": "https://www.scopus.com/inward/record.uri?eid=2-s2.0-85000000001",
+       "@rel": "scopus"
+      }
+     ]
+    },
+    {
+     "dc:identifier": "SCOPUS_ID:85000000002",
+     "eid": "2-s2.0-85000000002",
+     "dc:title": "Synthetic title two",
+     "prism:publicationName": "Test Journal",
+     "prism:coverDate": "2020-01-01",
+     "citedby-count": "0",
+     "subtypeDescription": "Review",
+     "openaccessFlag": false
+    }
+   ]
+  }
+ },
+ "scopus_search_empty": {
+  "search-results": {
+   "opensearch:totalResults": "0",
+   "entry": [
+    {
+     "@_fa": "true",
+     "error": "Result set was empty"
+    }
+   ]
+  }
+ },
+ "wos_documents": {
+  "metadata": {
+   "total": 2,
+   "page": 1,
+   "limit": 10
+  },
+  "hits": [
+   {
+    "uid": "WOS:000000000000001",
+    "title": "Synthetic WoS record",
+    "types": [
+     "Article"
+    ],
+    "source": {
+     "sourceTitle": "TEST JOURNAL",
+     "publishYear": 2022
+    },
+    "names": {
+     "authors": [
+      {
+       "displayName": "Surname, Given",
+       "wosStandard": "Surname, G",
+       "researcherId": "A-1009-2008"
+      },
+      {
+       "displayName": "Other, A",
+       "wosStandard": "Other, A"
+      }
+     ]
+    },
+    "links": {
+     "record": "https://www.webofscience.com/wos/woscc/full-record/WOS:000000000000001"
+    },
+    "citations": [
+     {
+      "db": "WOS",
+      "count": 7
+     }
+    ],
+    "identifiers": {
+     "doi": "10.1234/WOS.ONE",
+     "issn": "0000-0000"
+    }
+   },
+   {
+    "uid": "WOS:000000000000002",
+    "title": "Second synthetic record",
+    "types": [
+     "Review"
+    ],
+    "source": {
+     "sourceTitle": "TEST JOURNAL",
+     "publishYear": 2021
+    },
+    "names": {
+     "authors": []
+    },
+    "links": {},
+    "identifiers": {}
+   }
+  ]
+ },
+ "bibtex": "@article{a2021,\n  title={Open access and the {LIS} journals},\n  author={Paul, Snehasish and Kumar, Ashish},\n  journal={Test Journal},\n  year={2021}\n}\n\n@inproceedings{b,\n title = {Second {BibTeX} entry},\n doi = {https://doi.org/10.1002/ASI.24321},\n year = 2020,\n booktitle = {Proceedings}\n}\n@comment{ignored}\n@misc{c, title = \"Quoted title\", year = {c. 2019}}\n",
+ "ris": "TY  - JOUR\nTI  - First RIS title\nAU  - Paul, S.\nAU  - Kumar, A.\nPY  - 2020/03/01\nJO  - DESIDOC Journal of Library & Information Technology\nDO  - 10.14429/djlit.41.1.16000\nER  - \n\nTY  - JOUR\nT1  - Second RIS title\nY1  - 2019\nT2  - Library Hi Tech\nER  - \n",
+ "csv": "Authors,Title,Publication,Volume,Number,Pages,Year,Publisher,Cites\n\"Paul, S; Kumar, A\",\"A study of, commas\",Test Journal,1,2,1-10,2018,Pub,12\nX Y,Another title,Other,,,,2017,,\n"
+}
